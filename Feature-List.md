@@ -17,4 +17,4 @@ Technologies used
 Link to live site
 Link to Wiki docs
 Bonus Features.
-6.Google Maps
+6.
