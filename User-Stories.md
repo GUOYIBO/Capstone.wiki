@@ -69,7 +69,7 @@
 ### Query items
 * As a logged in user, I want to list all my recipes).
 
-###  Recommended recipes for a meal based on the current items 
-* As a logged in user, I want to see what I can cook based on the existing items(list all the recipes satisfied)
+###  Recommended recipes for a meal based on all existing items 
+* As a logged in user, I want to see what I can cook based on what items I have(list all the recipes satisfied)
 
 
