@@ -16,5 +16,5 @@ How to start development environment
 Technologies used
 Link to live site
 Link to Wiki docs
-Bonus Features
+Bonus Features.
 6.Google Maps
