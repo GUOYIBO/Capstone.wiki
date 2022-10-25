@@ -7,9 +7,9 @@ Users can use a demo login to try the site.
 Users can't use certain features without logging in (like posting and commenting).
 Logged in users are directed to their home feed where posts made by other users are shown.
 Logged out users are directed to a splash page asking them to login again.
-## 2. Hosting on Heroku
+## 2. 
 ## 3.
-## 4.
+## 4. Deploy on Heroku
 ## 5. Production README
 Brief explanation of what the app is and does.
 How to start development environment
