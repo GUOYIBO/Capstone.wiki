@@ -45,14 +45,31 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-### Create item
-* As a logged in user, I want to add new items to my pantry on the add item page.
+### Create items
+* As a logged in user, I want to add new items with item name, category, quantity, purchase date, expiration date and to my pantry on the add item page.
 
-### delete item
+### delete items
 * As a logged in user, I want to delete selected items from my pantry when there's no such items.
 
-### update item
+### update items
 * As a logged in user, I want to update quantity/expiration date of selected items.
 
+### query items
+* As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
+
+### Create recipes
+* As a logged in user, I want to create new recipe with different items(ingredients).
+
+### Delete recipes
+* As a logged in user, I want to delete selected recipes from my recipe list.
+
+### Update recipes
+* As a logged in user, I want to update elected recipes (name, ingredients).
+
+### Query items
+* As a logged in user, I want to list all my recipes).
+
+###  Recommended recipes for a meal based on the current items 
+* As a logged in user, I want to see what I can cook based on the existing items(list all the recipes satisfied)
 
 
