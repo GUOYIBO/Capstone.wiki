@@ -20,6 +20,6 @@
 
 ### Add Page
 <img width="602" alt="Screen Shot 2022-10-25 at 2 08 43 PM" src="https://user-images.githubusercontent.com/11731514/197886038-69ddad6c-eff0-4bd8-a4b0-e572a744ac97.png">
-### Recommended Recipe Page
 
+### Recommended Recipe Page
 <img width="1014" alt="Screen Shot 2022-10-25 at 2 45 31 PM" src="https://user-images.githubusercontent.com/11731514/197888221-b60e2b8c-0319-4b01-8f91-c32e1b18f8fc.png">
