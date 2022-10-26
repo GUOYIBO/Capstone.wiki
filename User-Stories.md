@@ -75,7 +75,7 @@
 ### Query favorite dishes
 * As a logged in user, I want to list all my favorite dishes).
 
-###  Recommended recipes for a meal based on all existing items 
-* As a logged in user, I want to see what I can cook based on what items I have(list all the recipes fulfilled)
+###  Recommended dishes based on all existing items 
+* As a logged in user, I want to see what I can cook based on what items I have(list all the dishes fulfilled)
 
 
