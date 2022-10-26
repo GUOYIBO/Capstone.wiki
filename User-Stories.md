@@ -49,7 +49,7 @@
 * As a logged in user, I want to update category name or image-url.
 
 ### Query category
-* As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
+* As a logged in user, I want to list all my categories)
 
 ### Create items
 * As a logged in user, I want to add new items with item name, category, quantity, purchase date, expiration date and to my pantry on the add item page.
@@ -64,13 +64,13 @@
 * As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
 
 ### Create dinner menu
-* As a logged in user, I want to create new recipe with different items(ingredients).
+* As a logged in user, I want to create new dinner menu with different items(ingredients).
 
 ### Delete dinner menu
-* As a logged in user, I want to delete selected recipes from my recipe list.
+* As a logged in user, I want to delete selected dinner menu from my dinner menu list.
 
 ### Update dinner menu
-* As a logged in user, I want to update elected recipes (name, ingredients).
+* As a logged in user, I want to update elected dinner menu name (name, ingredients).
 
 ### Query dinner menu
 * As a logged in user, I want to list all my dinner menus).
