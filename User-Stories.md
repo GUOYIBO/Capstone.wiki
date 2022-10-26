@@ -38,36 +38,42 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
-  * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+### Create category
+* As a logged in user, I want to add new category
+
+### Delete category
+* As a logged in user, I want to delete one of my categories.
+
+### Update category
+* As a logged in user, I want to update category name or image-url.
+
+### Query category
+* As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
 
 ### Create items
 * As a logged in user, I want to add new items with item name, category, quantity, purchase date, expiration date and to my pantry on the add item page.
 
-### delete items
+### Delete items
 * As a logged in user, I want to delete selected items from my pantry when there's no such items.
 
-### update items
+### Update items
 * As a logged in user, I want to update quantity/expiration date of selected items.
 
-### query items
+### Query items
 * As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
 
-### Create recipes
+### Create dinner menu
 * As a logged in user, I want to create new recipe with different items(ingredients).
 
-### Delete recipes
+### Delete dinner menu
 * As a logged in user, I want to delete selected recipes from my recipe list.
 
-### Update recipes
+### Update dinner menu
 * As a logged in user, I want to update elected recipes (name, ingredients).
 
-### Query items
-* As a logged in user, I want to list all my recipes).
+### Query dinner menu
+* As a logged in user, I want to list all my dinner menus).
 
 ###  Recommended recipes for a meal based on all existing items 
 * As a logged in user, I want to see what I can cook based on what items I have(list all the recipes fulfilled)
