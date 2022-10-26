@@ -1,3 +1,3 @@
 db schema
 
-<img width="1165" alt="Screen Shot 2022-10-25 at 9 09 14 PM" src="https://user-images.githubusercontent.com/11731514/197932802-7223cc11-6aee-44aa-a9fa-eada78cd8ba0.png">
+<img width="1156" alt="Screen Shot 2022-10-25 at 9 14 19 PM" src="https://user-images.githubusercontent.com/11731514/197932999-bd945dfa-a216-490e-ad22-047335666ead.png">
