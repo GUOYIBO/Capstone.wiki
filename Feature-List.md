@@ -12,22 +12,24 @@ Users can create new purchased pantry/grocery items
 Users can update pantry/grocery items
 Users can delete pantry/grocery items
 Users can view existing pantry/grocery items
-## 3. Dinner Menu CRUD
-Users can create new Dinner Menus.
-Users can update existing Dinner Menus.
-Users can delete selected Dinner Menus.
-Users can view existing Dinner Menus.
+
+## 3. Favorite dish CRUD
+Users can create new Favorite dish.
+Users can update existing Favorite dish.
+Users can delete selected Favorite dish.
+Users can view existing Favorite dish.
+
 ## 4. Category CRUD
 Users can create new Categories.
 Users can update existing Categories.
 Users can delete selected Categories.
 Users can view Categories.
 
-## 5. Item type CRUD
-Users can create new Item type.
-Users can update Item type.
-Users can delete Item type.
-Users can view Item type.
+## 5. purchase list CRUD
+Users can create a purchase list.
+Users can update a purchase list.
+Users can delete a purchase list.
+Users can view purchase list.
 
 
 
