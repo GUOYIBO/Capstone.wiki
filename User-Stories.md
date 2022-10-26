@@ -86,7 +86,7 @@
 * As a logged in user, I want to delete selected purchase list .
 
 ### Update a purchase list
-* As a logged in user, I want to update a dish(name, ingredients).
+* As a logged in user, I want to update a purchase list.
 
 ### View purchase lists
 * As a logged in user, I want to list all my purchase lists.
