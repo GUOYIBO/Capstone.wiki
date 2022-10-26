@@ -88,8 +88,8 @@
 ### Update a purchase list
 * As a logged in user, I want to update a dish(name, ingredients).
 
-### Query favorite dishes
-* As a logged in user, I want to list all my purchase lists).
+### View purchase lists
+* As a logged in user, I want to list all my purchase lists.
 
 
 
