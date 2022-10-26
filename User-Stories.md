@@ -79,3 +79,18 @@
 * As a logged in user, I want to see what I can cook based on what items I have(list all the dishes fulfilled)
 
 
+### Create a purchase list
+* As a logged in user, I want to create a purchase list.
+
+### Delete a purchase list
+* As a logged in user, I want to delete selected purchase list .
+
+### Update a purchase list
+* As a logged in user, I want to update a dish(name, ingredients).
+
+### Query favorite dishes
+* As a logged in user, I want to list all my purchase lists).
+
+
+
+
