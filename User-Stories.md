@@ -69,11 +69,11 @@
 ### Delete dinner menu
 * As a logged in user, I want to delete selected dinner menu from my dinner menu list.
 
-### Update dinner menu
-* As a logged in user, I want to update elected dinner menu name (name, ingredients).
+### Update a dish
+* As a logged in user, I want to update a dish(name, ingredients).
 
-### Query dinner menu
-* As a logged in user, I want to list all my dinner menus).
+### Query favorite dishes
+* As a logged in user, I want to list all my favorite dishes).
 
 ###  Recommended recipes for a meal based on all existing items 
 * As a logged in user, I want to see what I can cook based on what items I have(list all the recipes fulfilled)
