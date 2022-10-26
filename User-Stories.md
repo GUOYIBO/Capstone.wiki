@@ -63,11 +63,11 @@
 ### Query items
 * As a logged in user, I want to check what I have by specifying different query conditions (name, expires in days (toggle button))
 
-### Create dinner menu
-* As a logged in user, I want to create new dinner menu with different items(ingredients).
+### Create a dish
+* As a logged in user, I want to create new dish with different items(ingredients).
 
-### Delete dinner menu
-* As a logged in user, I want to delete selected dinner menu from my dinner menu list.
+### Delete a dish
+* As a logged in user, I want to delete selected dish .
 
 ### Update a dish
 * As a logged in user, I want to update a dish(name, ingredients).
