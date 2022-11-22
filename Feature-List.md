@@ -14,13 +14,19 @@ Users can update existing Categories.
 Users can delete selected Categories.
 Users can view Categories.
 
-## 3. Pantry/grocery item CRUD 
+## 3. Item type CRUD
+Users can create a new item type.
+Users can update an item type.
+Users can delete an item type.
+Users can view all item types.
+
+## 4. Pantry/grocery item CRUD 
 Users can create new purchased pantry/grocery items
 Users can update pantry/grocery items
 Users can delete pantry/grocery items
 Users can view existing pantry/grocery items
 
-## 4. Favorite dish CRUD
+## 5. Favorite dish CRUD
 Users can create new Favorite dish.
 Users can update existing Favorite dish.
 Users can delete selected Favorite dish.
@@ -34,12 +40,8 @@ Users can delete a purchase list.
 Users can view purchase list.
 
 
-## 6. Production README
-Brief explanation of what the app is and does.
-How to start development environment
-Technologies used
-Link to live site
-Link to Wiki docs
-Bonus Features.
+## 6. Search
+User can search all grocery items by name
 
-## 7. Search
+## 7. AWS Bucket
+Allows users to upload/delete images with AWS Bucket.
