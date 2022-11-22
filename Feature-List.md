@@ -33,13 +33,6 @@ Users can delete selected Favorite dish.
 Users can view existing Favorite dish.
 
 
-## 5. purchase list CRUD
-Users can create a purchase list.
-Users can update a purchase list.
-Users can delete a purchase list.
-Users can view purchase list.
-
-
 ## 6. Search
 User can search all grocery items by name
 
