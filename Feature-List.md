@@ -9,32 +9,32 @@ Logged in users are directed to their home feed where posts made by other users 
 Logged out users are directed to a splash page asking them to login again.
 
 ## 2. Category CRUD
-Users can create new Categories.
-Users can update existing Categories.
-Users can delete selected Categories.
-Users can view Categories.
+Users can create new categories with name and image.
+Users can update existing categories with name and image.
+Users can delete selected categories.
+Users can view all existing categories.
 
 ## 3. Item type CRUD
-Users can create a new item type.
-Users can update an item type.
+Users can create a new item type with specified category, name and image.
+Users can update an item type with name and image.
 Users can delete an item type.
-Users can view all item types.
+Users can view all existing item types.
 
-## 4. Pantry/grocery item CRUD 
-Users can create new purchased pantry/grocery items
-Users can update pantry/grocery items
-Users can delete pantry/grocery items
-Users can view existing pantry/grocery items
+## 4. User Item (Inventory)CRUD 
+Users can create new purchased items with quantities, purchase date and expiration date
+Users can update user items with quantities, purchase date and expiration date
+Users can delete user items
+Users can view existing user items with with quantities, purchase date and expiration date
 
 ## 5. Favorite dish CRUD
-Users can create new Favorite dish.
-Users can update existing Favorite dish.
+Users can create new Favorite dish with name, image and necessary items(Ingredients).
+Users can update existing Favorite dish with name, image and necessary items(Ingredients).
 Users can delete selected Favorite dish.
 Users can view existing Favorite dish.
 
 
 ## 6. Search
-User can search all grocery items by name
+User can search all user items(Inventory) by name.
 
 ## 7. AWS Bucket
-Allows users to upload/delete images with AWS Bucket.
+Allows users to upload/delete category/item type images with AWS Bucket.
