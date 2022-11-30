@@ -33,8 +33,8 @@ Users can delete selected Favorite dish.
 Users can view existing Favorite dish.
 
 
-## 6. Search
-User can search all user items(Inventory) by name.
+## 6. Search/Filter
+User can search for all user items(Inventory) by name. User can also filter items by category, purchase date and expiration date. 
 
 ## 7. AWS Bucket
 Allows users to upload/delete category/item type images with AWS Bucket.
